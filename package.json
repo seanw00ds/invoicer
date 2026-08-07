@@ -1,0 +1,26 @@
+{
+  "name": "acme-supplies-invoicer",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "dev": "wrangler dev",
+    "deploy": "wrangler deploy",
+    "db:local": "wrangler d1 execute invoicer --local --file=migrations/0001_init.sql",
+    "db:remote": "wrangler d1 execute invoicer --remote --file=migrations/0001_init.sql",
+    "ledger": "node scripts/export-ledger.mjs",
+    "auth:gmail": "node scripts/auth-gmail.mjs",
+    "hook:set": "node scripts/set-webhook.mjs"
+  },
+  "dependencies": {
+    "pdf-lib": "^1.17.1"
+  },
+  "devDependencies": {
+    "@cloudflare/workers-types": "^4.20250109.0",
+    "typescript": "^5.7.3",
+    "vitest": "^3.0.5",
+    "wrangler": "^3.107.0"
+  }
+}

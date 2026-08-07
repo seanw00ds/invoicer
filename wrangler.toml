@@ -1,0 +1,30 @@
+name = "invoicer"
+main = "src/index.ts"
+compatibility_date = "2025-01-15"
+compatibility_flags = ["nodejs_compat"]
+
+[[d1_databases]]
+binding = "DB"
+database_name = "invoicer"
+database_id = "REPLACE_WITH_YOUR_D1_DATABASE_ID"
+
+[triggers]
+# Thursday 06:30 UTC = 16:30 Sydney during AEST.
+# Sydney runs AEDT from early October to early April, when this lands at 17:30
+# local instead. Harmless -- Alex's office hours are Mon/Wed/Thu, so a
+# Thursday evening send is read Friday or Monday either way.
+crons = ["30 6 * * 4"]
+
+[vars]
+# Set to "false" for the first live run so nothing is actually emailed.
+# Flip to "true" only after the dry run has been checked end to end.
+SEND_ENABLED = "true"
+
+# Secrets (set with `wrangler secret put NAME`, never committed):
+#   TELEGRAM_BOT_TOKEN
+#   TELEGRAM_CHAT_ID
+#   TELEGRAM_WEBHOOK_SECRET
+#   GOOGLE_CLIENT_ID
+#   GOOGLE_CLIENT_SECRET
+#   GOOGLE_REFRESH_TOKEN
+#   LEDGER_TOKEN

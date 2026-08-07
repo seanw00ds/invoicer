@@ -1,0 +1,76 @@
+invoice_no,invoice_date,work_date,weekday,hours,rate,amount,description
+31,2025-09-29,2025-09-08,Monday,7.5,50.0,375.0,Acme Supplies Tue 8th Sep 8:00am-16:00pm
+31,2025-09-29,2025-09-08,Monday,4.75,50.0,237.5,Acme Supplies INSTALL Wed 8th Sep 7:15am-12:00pm
+31,2025-09-29,2025-09-08,Monday,6.5,50.0,325.0,Acme Supplies Thu 8th Sep 8:00am-15:00pm
+32,2025-10-11,2025-10-07,Tuesday,5.75,50.0,287.5,Acme Supplies Tue 7th Oct 9:15am-15:00pm
+33,2025-10-18,2025-10-07,Tuesday,4.5,50.0,225.0,Acme Supplies Mon 7th Oct 8:00am-12:30pm
+32,2025-10-11,2025-10-09,Thursday,7.5,50.0,375.0,Acme Supplies Thu 9th Oct 8:00am-16:00pm
+33,2025-10-18,2025-10-09,Thursday,6.0,50.0,300.0,Acme Supplies Tue 9th Oct 8:00am-14:00pm
+34,2025-10-30,2025-10-23,Thursday,6.5,50.0,325.0,Acme Supplies Thu 23rd Oct 8:00am-15:00pm
+34,2025-10-30,2025-10-30,Thursday,6.75,50.0,337.5,Acme Supplies Thu 30th Oct 8:00am-15:15pm
+35,2025-11-11,2025-11-11,Tuesday,7.5,50.0,375.0,Acme Supplies Tue 11th Nov 8:00am-16:00pm
+36,2025-12-12,2025-12-04,Thursday,7.5,50.0,375.0,Acme Supplies Thu 4th Dec 8:00am-16:00pm
+36,2025-12-12,2025-12-08,Monday,7.5,50.0,375.0,Acme Supplies Mon 8th Dec 8:00am-16:00pm
+36,2025-12-12,2025-12-09,Tuesday,7.5,50.0,375.0,Acme Supplies Tue 9th Dec 8:00am-16:00pm
+36,2025-12-12,2025-12-11,Thursday,7.5,50.0,375.0,Acme Supplies Thu 11th Dec 8:00am-16:00pm
+37,2025-12-18,2025-12-15,Monday,7.5,50.0,375.0,Acme Supplies Mon 15th Dec 8:00am-16:00pm
+37,2025-12-18,2025-12-16,Tuesday,7.5,50.0,375.0,Acme Supplies Tue 16th Dec 8:00am-16:00pm
+37,2025-12-18,2025-12-18,Thursday,7.5,50.0,375.0,Acme Supplies Thu 18th Dec 8:00am-16:00pm
+38,2025-12-25,2025-12-22,Monday,7.5,50.0,375.0,Acme Supplies Mon 22nd Dec 8:00am-16:00pm
+38,2025-12-25,2025-12-23,Tuesday,4.0,50.0,200.0,Acme Supplies Tue 23rd Dec 8:00am-12:00pm
+39,2026-01-16,2026-01-13,Tuesday,6.5,50.0,325.0,Acme Supplies Mon 13th Jan 10:00am-16:30pm
+39,2026-01-16,2026-01-14,Wednesday,7.0,50.0,350.0,Acme Supplies Tue 14th Jan 8:00am-15:30pm
+39,2026-01-16,2026-01-16,Friday,7.5,50.0,375.0,Acme Supplies Thu 16th Jan 8:00am-16:00pm
+40,2026-01-23,2026-01-19,Monday,7.5,50.0,375.0,Acme Supplies Monday 19th Jan 8:00am - 16:00pm
+40,2026-01-23,2026-01-20,Tuesday,7.5,50.0,375.0,Acme Supplies Tuesday 20th Jan 8:00am - 16:00pm
+40,2026-01-23,2026-01-22,Thursday,7.5,50.0,375.0,Acme Supplies Thursday 22nd Jan 8:00am - 16:00pm
+41,2026-01-30,2026-01-27,Tuesday,7.5,50.0,375.0,Acme Supplies Tuesday 27th Jan 8:00am - 16:00pm
+41,2026-01-30,2026-01-29,Thursday,7.5,50.0,375.0,Acme Supplies Thursday 29th Jan 8:00am - 16:00pm
+42,2026-02-09,2026-02-02,Monday,8.0,50.0,400.0,Acme Supplies Monday 2nd Feb 7:00am - 15:30pm
+42,2026-02-09,2026-02-03,Tuesday,7.5,50.0,375.0,Acme Supplies Tuesday 3rd Feb 8:00am - 16:00pm
+42,2026-02-09,2026-02-05,Thursday,7.5,50.0,375.0,Acme Supplies Thursday 5th Feb 8:00am - 16:00pm
+43,2026-02-16,2026-02-10,Tuesday,7.5,50.0,375.0,Acme Supplies Tuesday 10th Feb 8:00am - 16:00pm
+43,2026-02-16,2026-02-12,Thursday,7.5,50.0,375.0,Acme Supplies Thursday 12th Feb 8:00am - 16:00pm
+44,2026-02-23,2026-02-17,Tuesday,7.5,50.0,375.0,Acme Supplies Tuesday 17th Feb 8:00am - 16:00pm
+44,2026-02-23,2026-02-19,Thursday,7.5,50.0,375.0,Acme Supplies Thursday 19th Feb 8:00am - 16:00pm
+45,2026-03-06,2026-02-23,Monday,1.0,50.0,50.0,Acme Supplies Monday 23rd Feb 8:00am - 9:00am
+45,2026-03-06,2026-03-03,Tuesday,7.75,50.0,387.5,Acme Supplies Tuesday 3rd Mar 8:00am - 16:15pm
+45,2026-03-06,2026-03-05,Thursday,7.5,50.0,375.0,Acme Supplies Tuesday 5th Mar 8:00am - 16:00pm
+46,2026-03-15,2026-03-10,Tuesday,7.5,50.0,375.0,Acme Supplies Tuesday 10th Mar 8:00am - 16:00pm
+46,2026-03-15,2026-03-12,Thursday,7.5,50.0,375.0,Acme Supplies Thursday 12th Mar 8:00am - 16:00pm
+47,2026-03-27,2026-03-18,Wednesday,7.5,50.0,375.0,Acme Supplies Thursday 18th Mar 8:00am - 16:00pm
+47,2026-03-27,2026-03-19,Thursday,7.5,50.0,375.0,Acme Supplies Tuesday 19th Mar 8:00am - 16:00pm
+48,2026-03-27,2026-03-24,Tuesday,7.5,50.0,375.0,Acme Supplies Tuesday 24th Mar 8:00am - 16:00pm
+48,2026-03-27,2026-03-26,Thursday,7.5,50.0,375.0,Acme Supplies Thursday 26th Mar 8:00am - 16:00pm
+49,2026-04-05,2026-03-31,Tuesday,7.5,50.0,375.0,Acme Supplies Tuesday 31st Mar 8:00am - 16:00pm
+49,2026-04-05,2026-04-02,Thursday,8.0,50.0,400.0,Acme Supplies Thursday 2nd Apr 6:30am - 15:00pm (Install)
+50,2026-04-09,2026-04-07,Tuesday,7.5,50.0,375.0,Acme Supplies Tuesday 7th April 8:00am - 16:00pm
+50,2026-04-09,2026-04-09,Thursday,7.5,50.0,375.0,Acme Supplies Thursday 9th April  8:00am - 16:00pm
+51,2026-04-22,2026-04-14,Tuesday,7.5,50.0,375.0,Acme Supplies Tuesday 14th April 8:00am - 16:00pm
+51,2026-04-22,2026-04-16,Thursday,7.5,50.0,375.0,Acme Supplies Thursday 16th April 8:00am - 16:00pm
+52,2026-04-23,2026-04-21,Tuesday,8.0,50.0,400.0,Acme Supplies Tuesday 21st April 8:00am - 16:30pm
+52,2026-04-23,2026-04-23,Thursday,7.5,50.0,375.0,Acme Supplies Thursday 23rd April 8:00am - 16:00pm
+53,2026-05-06,2026-04-28,Tuesday,7.5,50.0,375.0,Acme Supplies Tuesday 28th April 8:00am - 16:00pm
+53,2026-05-06,2026-04-30,Thursday,7.5,50.0,375.0,Acme Supplies Thursday 30th April 8:00am - 16:00pm
+54,2026-05-12,2026-05-05,Tuesday,7.5,50.0,375.0,Acme Supplies Tuesday 5th May 8:00am - 16:00pm
+54,2026-05-12,2026-05-07,Thursday,7.5,50.0,375.0,Acme Supplies Thursday 7th May 8:00am - 16:00pm
+55,2026-05-15,2026-05-14,Thursday,7.5,50.0,375.0,Acme Supplies Tuesday 14th May 8:00am - 16:00pm
+56,2026-05-24,2026-05-19,Tuesday,7.5,50.0,375.0,Acme Supplies Tuesday 19th May 8:00am - 16:00pm
+56,2026-05-24,2026-05-21,Thursday,7.5,50.0,375.0,Acme Supplies Thursday 21st May 8:00am - 16:00pm
+57,2026-06-05,2026-05-26,Tuesday,7.5,50.0,375.0,Acme Supplies Tuesday 26th May 8:00am - 16:00pm
+57,2026-06-05,2026-05-28,Thursday,7.5,50.0,375.0,Acme Supplies Tuesday 28th May 8:00am - 16:00pm
+57,2026-06-05,2026-06-02,Tuesday,7.5,50.0,375.0,Acme Supplies Tuesday 2nd Jun 8:00am - 16:00pm
+57,2026-06-05,2026-06-04,Thursday,7.5,50.0,375.0,Acme Supplies Tuesday 4th Jun 8:00am - 16:00pm
+58,2026-06-19,2026-06-09,Tuesday,7.5,50.0,375.0,Acme Supplies Tuesday 9th Jun 8:00am - 16:00pm
+58,2026-06-19,2026-06-11,Thursday,7.5,50.0,375.0,Acme Supplies Thursday 11th Jun 8:00am - 16:00pm
+58,2026-06-19,2026-06-15,Monday,7.5,50.0,375.0,Acme Supplies Monday 15th Jun 8:00am - 16:00pm
+58,2026-06-19,2026-06-16,Tuesday,7.5,50.0,375.0,Acme Supplies Tuesday 16th Jun 8:00am - 16:00pm
+58,2026-06-19,2026-06-18,Thursday,7.5,50.0,375.0,Acme Supplies Thursday 18th Jun 8:00am - 16:00pm
+59,2026-06-25,2026-06-23,Tuesday,7.5,50.0,375.0,Acme Supplies Tuesday 23rd Jun 8:00am - 16:00pm
+59,2026-06-25,2026-06-25,Thursday,7.5,50.0,375.0,Acme Supplies Thursday 25th Jun 8:00am - 16:00pm
+60,2026-07-15,2026-06-30,Tuesday,7.5,50.0,375.0,Acme Supplies Tuesday 30rd Jun 8:00am - 16:00pm
+60,2026-07-15,2026-07-02,Thursday,7.5,50.0,375.0,Acme Supplies Thursday 2nd Jul 8:00am - 16:00pm
+60,2026-07-15,2026-07-07,Tuesday,7.5,50.0,375.0,Acme Supplies Tuesday 7th Jul 8:00am - 16:00pm
+60,2026-07-15,2026-07-09,Thursday,7.5,50.0,375.0,Acme Supplies Thursday 9th Jul 8:00am - 16:00pm
+61,2026-07-19,2026-07-14,Tuesday,7.5,50.0,375.0,Acme Supplies Tuesday 14th Jul 8:00am - 16:00pm
+61,2026-07-19,2026-07-16,Thursday,7.5,50.0,375.0,Acme Supplies Thursday 16th Jul 8:00am - 16:00pm
